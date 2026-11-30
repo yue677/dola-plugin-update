@@ -1,12 +1,12 @@
 {
-  "version": "0.9.193",
+  "version": "0.9.196",
   "plugin_id": "dola_doubao_auto_plugin",
   "name": "Anne自动化插件",
-  "url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.193/dola_doubao_auto_plugin-v0.9.193.zip",
-  "zip_url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.193/dola_doubao_auto_plugin-v0.9.193.zip",
-  "sha256": "bcbd545ee016d7190ccaa75559993578a519901b7fd0d3ef7a62cea509e47caa",
-  "size": 453950,
+  "url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.196/dola_doubao_auto_plugin-v0.9.196.zip",
+  "zip_url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.196/dola_doubao_auto_plugin-v0.9.196.zip",
+  "sha256": "446b085ee8ed3a2226f817f48a89d4a25d159948dd25c81d42d87ec43c60b256",
+  "size": 456271,
   "force": false,
-  "notes": "• 普通国际版即梦自动读取官网的 Unlimited 开关。开启且显示 0 积分时，同账号分镜依次提交。关闭后，新分镜可用积分直接提交，已提交的视频仍按各自回执下载并回传。\n• 分镜按钮持续显示「排队中」，切换分镜后会恢复状态。右侧「分镜并发与排队」默认折叠，显示活动任务数和排队数，展开后可滚动查看。\n• 普通国际版即梦保留素材的 @ 引用，去掉重复的「图片 1 是什么」说明。遇到少于 2 秒的音频，报错会标出对应角色或素材。\n• 国际版即梦 · 无限 2.5 改进参考素材上传的账号兼容性，识别当前页面是否提供上传入口，并反馈上传失败原因。",
-  "updated_at": "2026-11-28 15:31:42"
+  "notes": "• 普通国际版即梦会继续等待尚未就绪的参考素材，并在日志中标出等待或失败的素材。遇到可重试的上传失败或长时间停滞，会移除本次上传的附件，再用原分镜素材重传一次。\n• 普通国际版即梦和「无限 2.5」会清理提示词开头重复的图片、音频和视频编号说明，支持「图片6、7」这类合并编号。保留 @ 引用和手动参考图的站位说明。",
+  "updated_at": "2026-11-30 13:44:59"
 }

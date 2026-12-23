@@ -1,12 +1,12 @@
 {
-  "version": "0.9.196",
+  "version": "0.9.207",
   "plugin_id": "dola_doubao_auto_plugin",
   "name": "Anne自动化插件",
-  "url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.196/dola_doubao_auto_plugin-v0.9.196.zip",
-  "zip_url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.196/dola_doubao_auto_plugin-v0.9.196.zip",
-  "sha256": "446b085ee8ed3a2226f817f48a89d4a25d159948dd25c81d42d87ec43c60b256",
-  "size": 456271,
+  "url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.207/dola_doubao_auto_plugin-v0.9.207.zip",
+  "zip_url": "https://github.com/yue677/dola-plugin-update/releases/download/v0.9.207/dola_doubao_auto_plugin-v0.9.207.zip",
+  "sha256": "6490c94c658ee92409f8316ad91516fc38b4668f8125d7cde90077743912a0fb",
+  "size": 458047,
   "force": false,
-  "notes": "• 普通国际版即梦会继续等待尚未就绪的参考素材，并在日志中标出等待或失败的素材。遇到可重试的上传失败或长时间停滞，会移除本次上传的附件，再用原分镜素材重传一次。\n• 普通国际版即梦和「无限 2.5」会清理提示词开头重复的图片、音频和视频编号说明，支持「图片6、7」这类合并编号。保留 @ 引用和手动参考图的站位说明。",
-  "updated_at": "2026-11-30 13:44:59"
+  "notes": "• 修复 Dola 网页端普通 2.0 已进入 Chat 却仍等待 45 秒，随后提示“未确认 New Chat 对话模式和视频工具栏”的问题。\n• 发送分镜时只点击一次。页面响应慢或重新加载时，插件会等待并核对本分镜的原消息，避免重复提交。\n• 请等当前任务完成后选择“立即更新”，安装完成后完全退出并重新打开字字动画。",
+  "updated_at": "2026-12-23 19:14:38"
 }
